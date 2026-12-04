@@ -1,0 +1,224 @@
+{
+  "canvasWidth": 1262,
+  "canvasHeight": 1246,
+  "origin": "top-left",
+  "notes": "Approximate visible tooth bounds on the original front body, excluding transparent PNG padding. Numbered left to right in each row.",
+  "teeth": [
+    {
+      "file": "upper-01.png",
+      "sourceCanvasToothBox": {
+        "x": 301,
+        "y": 574,
+        "width": 58,
+        "height": 91
+      },
+      "pngPadding": 4,
+      "pngWidth": 85,
+      "pngHeight": 131
+    },
+    {
+      "file": "upper-02.png",
+      "sourceCanvasToothBox": {
+        "x": 369,
+        "y": 567,
+        "width": 68,
+        "height": 156
+      },
+      "pngPadding": 4,
+      "pngWidth": 107,
+      "pngHeight": 222
+    },
+    {
+      "file": "upper-03.png",
+      "sourceCanvasToothBox": {
+        "x": 447,
+        "y": 564,
+        "width": 52,
+        "height": 91
+      },
+      "pngPadding": 4,
+      "pngWidth": 85,
+      "pngHeight": 137
+    },
+    {
+      "file": "upper-04.png",
+      "sourceCanvasToothBox": {
+        "x": 526,
+        "y": 555,
+        "width": 19,
+        "height": 38
+      },
+      "pngPadding": 4,
+      "pngWidth": 33,
+      "pngHeight": 60
+    },
+    {
+      "file": "upper-05.png",
+      "sourceCanvasToothBox": {
+        "x": 538,
+        "y": 510,
+        "width": 66,
+        "height": 132
+      },
+      "pngPadding": 4,
+      "pngWidth": 104,
+      "pngHeight": 197
+    },
+    {
+      "file": "upper-06.png",
+      "sourceCanvasToothBox": {
+        "x": 604,
+        "y": 550,
+        "width": 27,
+        "height": 35
+      },
+      "pngPadding": 4,
+      "pngWidth": 47,
+      "pngHeight": 60
+    },
+    {
+      "file": "upper-07.png",
+      "sourceCanvasToothBox": {
+        "x": 631,
+        "y": 550,
+        "width": 27,
+        "height": 35
+      },
+      "pngPadding": 4,
+      "pngWidth": 48,
+      "pngHeight": 60
+    },
+    {
+      "file": "upper-08.png",
+      "sourceCanvasToothBox": {
+        "x": 659,
+        "y": 510,
+        "width": 66,
+        "height": 132
+      },
+      "pngPadding": 4,
+      "pngWidth": 105,
+      "pngHeight": 198
+    },
+    {
+      "file": "upper-09.png",
+      "sourceCanvasToothBox": {
+        "x": 720,
+        "y": 553,
+        "width": 21,
+        "height": 38
+      },
+      "pngPadding": 4,
+      "pngWidth": 38,
+      "pngHeight": 66
+    },
+    {
+      "file": "upper-10.png",
+      "sourceCanvasToothBox": {
+        "x": 769,
+        "y": 565,
+        "width": 53,
+        "height": 92
+      },
+      "pngPadding": 4,
+      "pngWidth": 83,
+      "pngHeight": 137
+    },
+    {
+      "file": "upper-11.png",
+      "sourceCanvasToothBox": {
+        "x": 828,
+        "y": 567,
+        "width": 68,
+        "height": 156
+      },
+      "pngPadding": 4,
+      "pngWidth": 110,
+      "pngHeight": 224
+    },
+    {
+      "file": "upper-12.png",
+      "sourceCanvasToothBox": {
+        "x": 904,
+        "y": 575,
+        "width": 57,
+        "height": 90
+      },
+      "pngPadding": 4,
+      "pngWidth": 87,
+      "pngHeight": 132
+    },
+    {
+      "file": "lower-01.png",
+      "sourceCanvasToothBox": {
+        "x": 277,
+        "y": 699,
+        "width": 101,
+        "height": 223
+      },
+      "pngPadding": 4,
+      "pngWidth": 150,
+      "pngHeight": 307
+    },
+    {
+      "file": "lower-02.png",
+      "sourceCanvasToothBox": {
+        "x": 332,
+        "y": 923,
+        "width": 38,
+        "height": 96
+      },
+      "pngPadding": 4,
+      "pngWidth": 60,
+      "pngHeight": 136
+    },
+    {
+      "file": "lower-03.png",
+      "sourceCanvasToothBox": {
+        "x": 351,
+        "y": 843,
+        "width": 65,
+        "height": 144
+      },
+      "pngPadding": 4,
+      "pngWidth": 98,
+      "pngHeight": 201
+    },
+    {
+      "file": "lower-04.png",
+      "sourceCanvasToothBox": {
+        "x": 846,
+        "y": 843,
+        "width": 64,
+        "height": 144
+      },
+      "pngPadding": 4,
+      "pngWidth": 97,
+      "pngHeight": 195
+    },
+    {
+      "file": "lower-05.png",
+      "sourceCanvasToothBox": {
+        "x": 890,
+        "y": 923,
+        "width": 40,
+        "height": 96
+      },
+      "pngPadding": 4,
+      "pngWidth": 61,
+      "pngHeight": 135
+    },
+    {
+      "file": "lower-06.png",
+      "sourceCanvasToothBox": {
+        "x": 882,
+        "y": 699,
+        "width": 102,
+        "height": 223
+      },
+      "pngPadding": 4,
+      "pngWidth": 153,
+      "pngHeight": 306
+    }
+  ]
+}
