@@ -13,15 +13,15 @@ MonoBehaviour:
   m_Name: GlobalOutlineSettings
   m_EditorClassIdentifier: Assembly-CSharp::RelicExample.Rendering.GlobalOutlineSettings
   outlineEnabled: 1
-  thickness: 0.33
+  thickness: 0
   outlineColor: {r: 0.05660379, g: 0.038593493, b: 0, a: 1}
-  opacity: 0.72
+  opacity: 0.02
   rimHighlight: 0.3
   silhouetteSmoothing: 1
   suppressCanopyHoles: 1
   includeTreeCanopies: 0
   includeBushes: 1
-  includeTrunks: 1
+  includeTrunks: 0
   vegetationSettingsVersion: 1
   includeBuildings: 1
   includeCandles: 1

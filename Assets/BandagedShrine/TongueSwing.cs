@@ -14,10 +14,23 @@ namespace RelicExample.BandagedShrine
         [SerializeField, Min(0.1f)] private float springFrequency = 2.8f;
         [SerializeField, Range(0.1f, 1f)] private float damping = 0.52f;
         [SerializeField, Range(1f, 18f)] private float maximumJointAngle = 12f;
+        [SerializeField, Min(0f)] private float groundClearance = 0.04f;
+        [SerializeField, HideInInspector] private FloorSample[] floorSamples = Array.Empty<FloorSample>();
+
+        [Serializable]
+        private struct FloorSample
+        {
+            public int boneA;
+            public int boneB;
+            public Vector3 pointA;
+            public Vector3 pointB;
+            public float weightB;
+        }
 
         private Quaternion[] rest;
         private Vector2[] angles;
         private Vector2[] angularVelocities;
+        private Matrix4x4[] boneToModel;
         private Vector3 previousPosition;
         private Quaternion previousRotation;
         private Vector3 previousVelocity;
@@ -95,6 +108,7 @@ namespace RelicExample.BandagedShrine
             rest = new Quaternion[bones.Length];
             angles = new Vector2[bones.Length];
             angularVelocities = new Vector2[bones.Length];
+            boneToModel = new Matrix4x4[bones.Length];
             for (int i = 0; i < bones.Length; i++)
                 rest[i] = bones[i].localRotation;
 
@@ -157,13 +171,65 @@ namespace RelicExample.BandagedShrine
                     angles[i] = limited;
                 }
 
+            }
+
+            ApplyPose(1f);
+            if (floorSamples.Length == 0 || LowestTonguePoint() >= groundClearance)
+                return;
+
+            // Neutral is above the feet. Back off the swing just enough to clear that plane.
+            float safe = 0f;
+            float blocked = 1f;
+            for (int check = 0; check < 6; check++)
+            {
+                float fraction = (safe + blocked) * 0.5f;
+                ApplyPose(fraction);
+                if (LowestTonguePoint() >= groundClearance)
+                    safe = fraction;
+                else
+                    blocked = fraction;
+            }
+
+            ApplyPose(safe);
+            for (int i = 1; i < bones.Length; i++)
+            {
+                angles[i] *= safe;
+                angularVelocities[i] *= 0.65f;
+            }
+        }
+
+        private void ApplyPose(float influence)
+        {
+            for (int i = 1; i < bones.Length; i++)
+            {
                 Transform bone = bones[i];
                 Quaternion worldToParent = Quaternion.Inverse(bone.parent.rotation);
                 Vector3 yawAxis = worldToParent * transform.up;
                 Vector3 pitchAxis = worldToParent * transform.right;
-                bone.localRotation = Quaternion.AngleAxis(angles[i].x, yawAxis) *
-                    Quaternion.AngleAxis(angles[i].y, pitchAxis) * rest[i];
+                bone.localRotation = Quaternion.AngleAxis(angles[i].x * influence, yawAxis) *
+                    Quaternion.AngleAxis(angles[i].y * influence, pitchAxis) * rest[i];
             }
+        }
+
+        private float LowestTonguePoint()
+        {
+            Matrix4x4 worldToModel = transform.worldToLocalMatrix;
+            for (int i = 0; i < bones.Length; i++)
+                boneToModel[i] = worldToModel * bones[i].localToWorldMatrix;
+
+            float lowest = float.PositiveInfinity;
+            foreach (FloorSample sample in floorSamples)
+            {
+                float a = boneToModel[sample.boneA].MultiplyPoint3x4(sample.pointA).y;
+                float height = a;
+                if (sample.weightB > 0f)
+                {
+                    float b = boneToModel[sample.boneB].MultiplyPoint3x4(sample.pointB).y;
+                    height = Mathf.Lerp(a, b, sample.weightB);
+                }
+                lowest = Mathf.Min(lowest, height);
+            }
+            return lowest;
         }
 
         private void RestorePose()

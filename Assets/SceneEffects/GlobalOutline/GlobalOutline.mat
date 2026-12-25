@@ -30,8 +30,8 @@ Material:
     - _NormalThreshold: 0.55
     - _OutlineDebug: 0
     - _OutlineEnabled: 1
-    - _OutlineOpacity: 0.72
-    - _OutlineWidth: 0.33
+    - _OutlineOpacity: 0.02
+    - _OutlineWidth: 0
     - _RimHighlight: 0.3
     - _SuppressCanopyHoles: 1
     m_Colors:
