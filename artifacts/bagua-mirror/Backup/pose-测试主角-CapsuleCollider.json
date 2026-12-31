@@ -1,0 +1,28 @@
+{
+    "CapsuleCollider": {
+        "m_Material": {
+            "instanceID": 0
+        },
+        "m_IncludeLayers": {
+            "serializedVersion": "2",
+            "m_Bits": 0
+        },
+        "m_ExcludeLayers": {
+            "serializedVersion": "2",
+            "m_Bits": 0
+        },
+        "m_LayerOverridePriority": 0,
+        "m_IsTrigger": false,
+        "m_ProvidesContacts": false,
+        "m_Enabled": true,
+        "serializedVersion": "2",
+        "m_Radius": 0.24444447457790376,
+        "m_Height": 1.7555558681488038,
+        "m_Direction": 1,
+        "m_Center": {
+            "x": 0.0,
+            "y": 0.8777779340744019,
+            "z": 0.0
+        }
+    }
+}

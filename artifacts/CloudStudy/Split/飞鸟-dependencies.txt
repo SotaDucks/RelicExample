@@ -1,0 +1,4 @@
+Assets/场景/qy模型/鸟类和云雾/飞鸟/飞鸟.mat
+Assets/场景/qy模型/鸟类和云雾/飞鸟/飞鸟.prefab
+Assets/场景/qy模型/鸟类和云雾/飞鸟/EgretFlight.shader
+Assets/场景/qy模型/鸟类和云雾/飞鸟/白鸟群.asset

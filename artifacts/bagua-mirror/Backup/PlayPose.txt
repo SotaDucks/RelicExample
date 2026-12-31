@@ -1,0 +1,5 @@
+Assets/场景/level安全场景.unity playing True dirty True paused False cam (60.48823, 43.79797, 111.48510) rot (0.221164, 0.677288, -0.223693, 0.665078) deg (36.67, 91.09, 0.15) field 55 size 1615x761
+player GameObject/测试主角 pos (68.7085300, 30.3058100, 112.6178000) rot (0.0000000, 0.0000002, 0.0000000, -1.0000000) local (51.4285300, 0.7358074, 98.4477700) vel (0.0000, 0.0000, 0.0000) forward (0.00, 0.00, 1.00) scene pos (17.28, 29.57, 14.17)
+rig local (52.2785300, 6.4372830, 97.3477700) direction (-0.0817216, -0.9346259, 0.3461158) rotation (0.5638021, -0.0952328, 0.0656572, 0.8177696) children 2 center (-0.0479546, -0.0930227, -0.3440897)
+mat keywords  flag None valid True
+after mat keywords _EMISSION flag BakedEmissive

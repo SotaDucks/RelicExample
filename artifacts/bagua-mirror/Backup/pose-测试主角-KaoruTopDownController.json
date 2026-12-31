@@ -1,0 +1,35 @@
+{
+    "MonoBehaviour": {
+        "m_Enabled": true,
+        "m_EditorHideFlags": 0,
+        "m_Name": "",
+        "m_EditorClassIdentifier": "Assembly-CSharp::KaoruTopDownController",
+        "gameplayCamera": {
+            "instanceID": 0
+        },
+        "animationController": {
+            "fileID": 9100000,
+            "guid": "03e209fccdb012b41b662f2aca062530",
+            "type": 2
+        },
+        "runSpeed": 7.0,
+        "turnSpeed": 540.0,
+        "acceleration": 28.0,
+        "deceleration": 40.0,
+        "fullTurnAnimationAngle": 45.0,
+        "turnAnimationDamping": 0.05999999865889549,
+        "walkableLayers": {
+            "serializedVersion": "2",
+            "m_Bits": 4294967295
+        },
+        "maxGroundSlope": 50.0,
+        "maxStepHeight": 0.8999999761581421,
+        "stepClimbSpeed": 3.0,
+        "groundSnapDistance": 0.5,
+        "attackSpeed": 2.0,
+        "faceMouseWhenAttacking": true,
+        "attackMoveSpeed": 2.0,
+        "aimTurnSpeed": 1440.0,
+        "walkBackDamping": 0.07999999821186066
+    }
+}

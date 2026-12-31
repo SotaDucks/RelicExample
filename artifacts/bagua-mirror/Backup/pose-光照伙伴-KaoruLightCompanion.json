@@ -1,0 +1,29 @@
+{
+    "MonoBehaviour": {
+        "m_Enabled": true,
+        "m_EditorHideFlags": 0,
+        "m_Name": "",
+        "m_EditorClassIdentifier": "Assembly-CSharp::KaoruLightCompanion",
+        "target": {
+            "instanceID": 0
+        },
+        "beam": {
+            "instanceID": 0
+        },
+        "followOffset": {
+            "x": 0.8500000238418579,
+            "y": 5.559999942779541,
+            "z": -1.100000023841858
+        },
+        "followSmoothTime": 0.2199999988079071,
+        "turnSpeed": 180.0,
+        "followMovementDirection": true,
+        "movementThreshold": 0.10000000149011612,
+        "teleportDistance": 8.0,
+        "lookAheadDistance": 2.5,
+        "aimHeight": -4.0,
+        "aimSmoothTime": 0.07999999821186066,
+        "hoverAmplitude": 0.20000000298023225,
+        "hoverFrequency": 0.4000000059604645
+    }
+}

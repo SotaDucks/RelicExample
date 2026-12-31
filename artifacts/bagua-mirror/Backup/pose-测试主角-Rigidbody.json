@@ -1,0 +1,39 @@
+{
+    "Rigidbody": {
+        "serializedVersion": "5",
+        "m_Mass": 1.0,
+        "m_LinearDamping": 0.0,
+        "m_AngularDamping": 0.05000000074505806,
+        "m_CenterOfMass": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "m_InertiaTensor": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+        },
+        "m_InertiaRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+        },
+        "m_IncludeLayers": {
+            "serializedVersion": "2",
+            "m_Bits": 0
+        },
+        "m_ExcludeLayers": {
+            "serializedVersion": "2",
+            "m_Bits": 0
+        },
+        "m_ImplicitCom": true,
+        "m_ImplicitTensor": true,
+        "m_UseGravity": true,
+        "m_IsKinematic": false,
+        "m_Interpolate": 1,
+        "m_Constraints": 112,
+        "m_CollisionDetection": 2
+    }
+}

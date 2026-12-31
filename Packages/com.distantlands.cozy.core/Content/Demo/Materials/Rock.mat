@@ -142,14 +142,14 @@ Material:
     - _CastShadows: 1
     - _ClearCoatMask: 0
     - _ClearCoatSmoothness: 0
-    - _Cloud_Change: 0.005
-    - _Cloud_Cover: 0.05
-    - _Cloud_Density: -0.03
-    - _Cloud_Strength: 1
+    - _Cloud_Change: 0.001
+    - _Cloud_Cover: 0.35
+    - _Cloud_Density: -0.12
+    - _Cloud_Strength: 0.15
     - _Cull: 2
     - _Cutoff: 0.5
-    - _DepthEdgeStrength: 1.4
-    - _DepthThreshold: 0.01
+    - _DepthEdgeStrength: 1.52
+    - _DepthThreshold: 0.24
     - _DetailAlbedoMapScale: 1
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
@@ -160,10 +160,10 @@ Material:
     - _GlossyReflections: 1
     - _Metallic: 0
     - _MetallicMultiplier: 0
-    - _MinimumDarkness: 0.73
+    - _MinimumDarkness: 0.8
     - _Mode: 0
-    - _NormalEdgeStrength: 24
-    - _NormalThreshold: 0.14
+    - _NormalEdgeStrength: 23.54
+    - _NormalThreshold: 0.27
     - _OUTLINESENABLED: 1
     - _OcclusionStrength: 1
     - _Parallax: 0.02
@@ -192,8 +192,8 @@ Material:
     - __dirty: 0
     m_Colors:
     - _BaseColor: {r: 0.45283014, g: 0.45283014, b: 0.45283014, a: 0}
-    - _Cloud_Movement: {r: 1, g: 1, b: 0, a: 0}
-    - _Cloud_Step: {r: 13, g: 17, b: 0, a: 0}
+    - _Cloud_Movement: {r: 0.2, g: 0.2, b: 0, a: 0}
+    - _Cloud_Step: {r: 118.7, g: 85.8, b: 0, a: 0}
     - _Color: {r: 0.45283008, g: 0.45283008, b: 0.45283008, a: 0}
     - _DiffuseColor: {r: 0.35220122, g: 0.35220122, b: 0.35220122, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 0}

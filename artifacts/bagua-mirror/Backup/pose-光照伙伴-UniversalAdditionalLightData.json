@@ -1,0 +1,33 @@
+{
+    "MonoBehaviour": {
+        "m_Enabled": true,
+        "m_EditorHideFlags": 0,
+        "m_Name": "",
+        "m_EditorClassIdentifier": "Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData",
+        "m_UsePipelineSettings": true,
+        "m_AdditionalLightsShadowResolutionTier": 2,
+        "m_CustomShadowLayers": false,
+        "m_LightCookieSize": {
+            "x": 1.0,
+            "y": 1.0
+        },
+        "m_LightCookieOffset": {
+            "x": 0.0,
+            "y": 0.0
+        },
+        "m_SoftShadowQuality": 0,
+        "m_RenderingLayersMask": {
+            "serializedVersion": "0",
+            "m_Bits": 1
+        },
+        "m_ShadowRenderingLayersMask": {
+            "serializedVersion": "0",
+            "m_Bits": 1
+        },
+        "m_Version": 4,
+        "m_LightLayerMask": 1,
+        "m_ShadowLayerMask": 1,
+        "m_RenderingLayers": 1,
+        "m_ShadowRenderingLayers": 1
+    }
+}

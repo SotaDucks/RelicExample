@@ -1,0 +1,864 @@
+{
+    "Material": {
+        "serializedVersion": "8",
+        "m_Name": "11.24",
+        "m_Shader": {
+            "fileID": -6465566751694194690,
+            "guid": "20d360642f7a3fd48b9509f622d23431",
+            "type": 3
+        },
+        "m_Parent": {
+            "instanceID": 0
+        },
+        "m_ModifiedSerializedProperties": 0,
+        "m_ValidKeywords": [],
+        "m_InvalidKeywords": [],
+        "m_LightmapFlags": 4,
+        "m_EnableInstancingVariants": true,
+        "m_DoubleSidedGI": false,
+        "m_CustomRenderQueue": -1,
+        "stringTagMap": {},
+        "disabledShaderPasses": [
+            "MOTIONVECTORS"
+        ],
+        "m_LockedProperties": "",
+        "m_SavedProperties": {
+            "serializedVersion": "3",
+            "m_TexEnvs": [
+                {
+                    "first": "_BaseMap",
+                    "second": {
+                        "m_Texture": {
+                            "fileID": 2800000,
+                            "guid": "16a75f85e04b20945bf7fe6262092665",
+                            "type": 3
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "_Base_Map",
+                    "second": {
+                        "m_Texture": {
+                            "fileID": 2800000,
+                            "guid": "b93d9b049e27a034494f0f168c33a149",
+                            "type": 3
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "_Basemap",
+                    "second": {
+                        "m_Texture": {
+                            "fileID": 2800000,
+                            "guid": "9a33d8da37846f44a8ab3f8a42d7b16d",
+                            "type": 3
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "_BumpMap",
+                    "second": {
+                        "m_Texture": {
+                            "instanceID": 0
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "_DetailAlbedoMap",
+                    "second": {
+                        "m_Texture": {
+                            "instanceID": 0
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "_DetailMask",
+                    "second": {
+                        "m_Texture": {
+                            "instanceID": 0
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "_DetailNormalMap",
+                    "second": {
+                        "m_Texture": {
+                            "instanceID": 0
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "_EmissionMap",
+                    "second": {
+                        "m_Texture": {
+                            "instanceID": 0
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "_Emission_Map",
+                    "second": {
+                        "m_Texture": {
+                            "instanceID": 0
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "_MainTex",
+                    "second": {
+                        "m_Texture": {
+                            "instanceID": 0
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "_MetallicGlossMap",
+                    "second": {
+                        "m_Texture": {
+                            "instanceID": 0
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "_OcclusionMap",
+                    "second": {
+                        "m_Texture": {
+                            "instanceID": 0
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "_ParallaxMap",
+                    "second": {
+                        "m_Texture": {
+                            "instanceID": 0
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "_SpecGlossMap",
+                    "second": {
+                        "m_Texture": {
+                            "instanceID": 0
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "unity_Lightmaps",
+                    "second": {
+                        "m_Texture": {
+                            "instanceID": 0
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "unity_LightmapsInd",
+                    "second": {
+                        "m_Texture": {
+                            "instanceID": 0
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                },
+                {
+                    "first": "unity_ShadowMasks",
+                    "second": {
+                        "m_Texture": {
+                            "instanceID": 0
+                        },
+                        "m_Scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "m_Offset": {
+                            "x": 0.0,
+                            "y": 0.0
+                        }
+                    }
+                }
+            ],
+            "m_Ints": [],
+            "m_Floats": [
+                {
+                    "first": "_Alpha",
+                    "second": 0.0
+                },
+                {
+                    "first": "_AlphaClip",
+                    "second": 0.0
+                },
+                {
+                    "first": "_AlphaToMask",
+                    "second": 0.0
+                },
+                {
+                    "first": "_Alpha_Channel",
+                    "second": 1.0
+                },
+                {
+                    "first": "_Alpha_Clip",
+                    "second": 0.4000000059604645
+                },
+                {
+                    "first": "_Blend",
+                    "second": 0.0
+                },
+                {
+                    "first": "_BlendModePreserveSpecular",
+                    "second": 1.0
+                },
+                {
+                    "first": "_Bottom_Power",
+                    "second": 1.0
+                },
+                {
+                    "first": "_Bottom_Range",
+                    "second": 0.5799999833106995
+                },
+                {
+                    "first": "_Bottom_Range_Power",
+                    "second": 0.6100000143051148
+                },
+                {
+                    "first": "_Bottom_Value",
+                    "second": 0.2540000081062317
+                },
+                {
+                    "first": "_Branch",
+                    "second": -0.11299999803304672
+                },
+                {
+                    "first": "_BumpScale",
+                    "second": 1.0
+                },
+                {
+                    "first": "_ClearCoatMask",
+                    "second": 0.0
+                },
+                {
+                    "first": "_ClearCoatSmoothness",
+                    "second": 0.0
+                },
+                {
+                    "first": "_Contour_Range",
+                    "second": 0.9700000286102295
+                },
+                {
+                    "first": "_Cull",
+                    "second": 2.0
+                },
+                {
+                    "first": "_Cutoff",
+                    "second": 0.5
+                },
+                {
+                    "first": "_Dark",
+                    "second": 0.0
+                },
+                {
+                    "first": "_Density",
+                    "second": 0.6000000238418579
+                },
+                {
+                    "first": "_DetailAlbedoMapScale",
+                    "second": 1.0
+                },
+                {
+                    "first": "_DetailNormalMapScale",
+                    "second": 1.0
+                },
+                {
+                    "first": "_Dither",
+                    "second": 3.0
+                },
+                {
+                    "first": "_DstBlend",
+                    "second": 0.0
+                },
+                {
+                    "first": "_DstBlendAlpha",
+                    "second": 0.0
+                },
+                {
+                    "first": "_Emission",
+                    "second": 0.5
+                },
+                {
+                    "first": "_Emission_Strength",
+                    "second": 0.47699999809265139
+                },
+                {
+                    "first": "_EnvironmentReflections",
+                    "second": 1.0
+                },
+                {
+                    "first": "_Float",
+                    "second": 0.20000000298023225
+                },
+                {
+                    "first": "_GlossMapScale",
+                    "second": 0.0
+                },
+                {
+                    "first": "_Glossiness",
+                    "second": 0.0
+                },
+                {
+                    "first": "_GlossyReflections",
+                    "second": 0.0
+                },
+                {
+                    "first": "_Greyscale",
+                    "second": 1.0
+                },
+                {
+                    "first": "_Greyscale_Map",
+                    "second": 1.0
+                },
+                {
+                    "first": "_Hardness",
+                    "second": 0.0
+                },
+                {
+                    "first": "_InnerValue",
+                    "second": 1.1299999952316285
+                },
+                {
+                    "first": "_Inner_Value",
+                    "second": 1.0
+                },
+                {
+                    "first": "_Metallic",
+                    "second": 0.0
+                },
+                {
+                    "first": "_OcclusionStrength",
+                    "second": 1.0
+                },
+                {
+                    "first": "_Offset",
+                    "second": 0.20000000298023225
+                },
+                {
+                    "first": "_OuterValue",
+                    "second": 0.3400000035762787
+                },
+                {
+                    "first": "_Outer_Value",
+                    "second": 1.8600000143051148
+                },
+                {
+                    "first": "_Parallax",
+                    "second": 0.004999999888241291
+                },
+                {
+                    "first": "_Pix",
+                    "second": 0.0
+                },
+                {
+                    "first": "_Pix_Intensity",
+                    "second": 9.8100004196167
+                },
+                {
+                    "first": "_Position",
+                    "second": 0.0
+                },
+                {
+                    "first": "_Power",
+                    "second": 2.059999942779541
+                },
+                {
+                    "first": "_QueueControl",
+                    "second": 0.0
+                },
+                {
+                    "first": "_QueueOffset",
+                    "second": 0.0
+                },
+                {
+                    "first": "_Range",
+                    "second": 0.3490000069141388
+                },
+                {
+                    "first": "_ReceiveShadows",
+                    "second": 1.0
+                },
+                {
+                    "first": "_Smoothness",
+                    "second": 0.0
+                },
+                {
+                    "first": "_SmoothnessTextureChannel",
+                    "second": 0.0
+                },
+                {
+                    "first": "_SpecularHighlights",
+                    "second": 1.0
+                },
+                {
+                    "first": "_Speed",
+                    "second": 1.2000000476837159
+                },
+                {
+                    "first": "_SrcBlend",
+                    "second": 1.0
+                },
+                {
+                    "first": "_SrcBlendAlpha",
+                    "second": 1.0
+                },
+                {
+                    "first": "_Strength",
+                    "second": 0.20000000298023225
+                },
+                {
+                    "first": "_Surface",
+                    "second": 0.0
+                },
+                {
+                    "first": "_Top_Power",
+                    "second": 1.0
+                },
+                {
+                    "first": "_Top_Range",
+                    "second": 0.019999999552965165
+                },
+                {
+                    "first": "_Top_Range_Power",
+                    "second": 0.3499999940395355
+                },
+                {
+                    "first": "_Top_Value",
+                    "second": 0.2409999966621399
+                },
+                {
+                    "first": "_UP",
+                    "second": -5.380000114440918
+                },
+                {
+                    "first": "_UV1",
+                    "second": 0.0
+                },
+                {
+                    "first": "_UV1_Falloff",
+                    "second": 0.0
+                },
+                {
+                    "first": "_UV1_Hardness",
+                    "second": 0.0
+                },
+                {
+                    "first": "_UV2",
+                    "second": 0.0
+                },
+                {
+                    "first": "_UVspeed",
+                    "second": 1.0
+                },
+                {
+                    "first": "_Up_Power",
+                    "second": 2.819999933242798
+                },
+                {
+                    "first": "_Up_Range",
+                    "second": 1.0
+                },
+                {
+                    "first": "_Up_Value",
+                    "second": 0.0
+                },
+                {
+                    "first": "_Variation_Scale",
+                    "second": 0.30000001192092898
+                },
+                {
+                    "first": "_Variation_Seed",
+                    "second": 7.150000095367432
+                },
+                {
+                    "first": "_Variation_Strength",
+                    "second": 0.20000000298023225
+                },
+                {
+                    "first": "_Variation_Threshold",
+                    "second": 0.20000000298023225
+                },
+                {
+                    "first": "_Variation_Value",
+                    "second": 0.5799999833106995
+                },
+                {
+                    "first": "_Wind_Density",
+                    "second": 1.1299999952316285
+                },
+                {
+                    "first": "_Wind_Speed",
+                    "second": 1.9800000190734864
+                },
+                {
+                    "first": "_Wind_Strength",
+                    "second": 0.25
+                },
+                {
+                    "first": "_WorkflowMode",
+                    "second": 1.0
+                },
+                {
+                    "first": "_ZWrite",
+                    "second": 1.0
+                },
+                {
+                    "first": "_up",
+                    "second": 0.878000020980835
+                }
+            ],
+            "m_Colors": [
+                {
+                    "first": "_BaseColor",
+                    "second": {
+                        "r": 1.0,
+                        "g": 1.0,
+                        "b": 1.0,
+                        "a": 1.0
+                    }
+                },
+                {
+                    "first": "_Base_Color",
+                    "second": {
+                        "r": 0.5411764979362488,
+                        "g": 0.43529412150382998,
+                        "b": 0.49365919828414919,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_Bottom_Color",
+                    "second": {
+                        "r": 0.26475659012794497,
+                        "g": 0.16064436733722688,
+                        "b": 0.35849058628082278,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_Color",
+                    "second": {
+                        "r": 0.3310786783695221,
+                        "g": 0.4528301954269409,
+                        "b": 0.39956390857696535,
+                        "a": 1.0
+                    }
+                },
+                {
+                    "first": "_Color_1",
+                    "second": {
+                        "r": 0.4905660152435303,
+                        "g": 0.3446786403656006,
+                        "b": 0.039337847381830218,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_Color_2",
+                    "second": {
+                        "r": 0.0,
+                        "g": 0.07149605453014374,
+                        "b": 0.02598504163324833,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_Color_3",
+                    "second": {
+                        "r": 0.0,
+                        "g": 0.19323889911174775,
+                        "b": 0.2641509175300598,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_Color_UP",
+                    "second": {
+                        "r": 0.5377358198165894,
+                        "g": 0.466921329498291,
+                        "b": 0.3830099403858185,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_Direction",
+                    "second": {
+                        "r": 0.5,
+                        "g": 0.20000000298023225,
+                        "b": 0.0,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_Distance",
+                    "second": {
+                        "r": 0.5,
+                        "g": 2.0,
+                        "b": 0.0,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_EmissionColor",
+                    "second": {
+                        "r": 0.0,
+                        "g": 0.0,
+                        "b": 0.0,
+                        "a": 1.0
+                    }
+                },
+                {
+                    "first": "_Emission_Color",
+                    "second": {
+                        "r": 0.0,
+                        "g": 0.0,
+                        "b": 0.0,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_InnerColor",
+                    "second": {
+                        "r": 0.2845318913459778,
+                        "g": 0.43396228551864626,
+                        "b": 0.3123328983783722,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_Inner_Color",
+                    "second": {
+                        "r": 0.6470588445663452,
+                        "g": 0.13046404719352723,
+                        "b": 0.12156862765550614,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_Movement",
+                    "second": {
+                        "r": 0.6000000238418579,
+                        "g": 0.4000000059604645,
+                        "b": 0.0,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_OuterColor",
+                    "second": {
+                        "r": 0.16126735508441926,
+                        "g": 0.22641509771347047,
+                        "b": 0.22247043251991273,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_Outer_Color",
+                    "second": {
+                        "r": 0.32156863808631899,
+                        "g": 0.1712614744901657,
+                        "b": 0.13725490868091584,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_SpecColor",
+                    "second": {
+                        "r": 0.19999995827674867,
+                        "g": 0.19999995827674867,
+                        "b": 0.19999995827674867,
+                        "a": 1.0
+                    }
+                },
+                {
+                    "first": "_Top_Color",
+                    "second": {
+                        "r": 0.24025964736938477,
+                        "g": 0.20946554839611054,
+                        "b": 0.5597484111785889,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_UP_Color",
+                    "second": {
+                        "r": 0.8962264060974121,
+                        "g": 0.594085693359375,
+                        "b": 0.32551616430282595,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_Variation_Color_A",
+                    "second": {
+                        "r": 0.15859732031822205,
+                        "g": 0.5094339847564697,
+                        "b": 0.3589913547039032,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_Variation_Color_B",
+                    "second": {
+                        "r": 0.5031446218490601,
+                        "g": 0.18511918187141419,
+                        "b": 0.23351438343524934,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_Variation_Color_C",
+                    "second": {
+                        "r": 0.24528300762176515,
+                        "g": 0.039337802678346637,
+                        "b": 0.11539678275585175,
+                        "a": 0.0
+                    }
+                },
+                {
+                    "first": "_Variation_Color_D",
+                    "second": {
+                        "r": 0.044202301651239398,
+                        "g": 0.03529411926865578,
+                        "b": 0.0470588244497776,
+                        "a": 0.0
+                    }
+                }
+            ]
+        },
+        "m_BuildTextureStacks": [],
+        "m_AllowLocking": true
+    }
+}

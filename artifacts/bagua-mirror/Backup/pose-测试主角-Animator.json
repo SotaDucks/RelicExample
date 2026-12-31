@@ -1,0 +1,27 @@
+{
+    "Animator": {
+        "serializedVersion": "7",
+        "m_Enabled": true,
+        "m_Avatar": {
+            "fileID": 9000000,
+            "guid": "210fc64fff8d6294a8a87cf6c69cb8b7",
+            "type": 3
+        },
+        "m_Controller": {
+            "fileID": 9100000,
+            "guid": "03e209fccdb012b41b662f2aca062530",
+            "type": 2
+        },
+        "m_CullingMode": 0,
+        "m_UpdateMode": 0,
+        "m_ApplyRootMotion": false,
+        "m_LinearVelocityBlending": false,
+        "m_StabilizeFeet": false,
+        "m_AnimatePhysics": false,
+        "m_WarningMessage": "",
+        "m_HasTransformHierarchy": true,
+        "m_AllowConstantClipSamplingOptimization": true,
+        "m_KeepAnimatorStateOnDisable": false,
+        "m_WriteDefaultValuesOnDisable": false
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "Transform": {
+        "serializedVersion": "2",
+        "m_LocalRotation": {
+            "x": 0.0,
+            "y": 2.2348983463871264e-7,
+            "z": 0.0,
+            "w": -1.0
+        },
+        "m_LocalPosition": {
+            "x": 51.42852783203125,
+            "y": 0.7358074188232422,
+            "z": 98.44776916503906
+        },
+        "m_LocalScale": {
+            "x": 1.7999999523162842,
+            "y": 1.7999999523162842,
+            "z": 1.7999999523162842
+        },
+        "m_ConstrainProportionsScale": true,
+        "m_LocalEulerAnglesHint": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        }
+    }
+}

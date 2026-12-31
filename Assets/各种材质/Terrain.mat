@@ -25,14 +25,15 @@ Material:
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
+  - _ALPHATEST_ON
   - _CLOUDSENABLED
   m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
+  m_CustomRenderQueue: 2450
   stringTagMap:
-    RenderType: Opaque
+    RenderType: TransparentCutout
   disabledShaderPasses:
   - MOTIONVECTORS
   m_LockedProperties: 
@@ -97,8 +98,8 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _AlphaClip: 0
-    - _AlphaToMask: 0
+    - _AlphaClip: 1
+    - _AlphaToMask: 1
     - _AmbientStrength: 0.1
     - _Blend: 0
     - _BlendModePreserveSpecular: 1
@@ -109,7 +110,7 @@ Material:
     - _ClearCoatMask: 0
     - _ClearCoatSmoothness: 0
     - _Cloud_Change: 0.005
-    - _Cloud_Cover: 0.6
+    - _Cloud_Cover: 0.34
     - _Cloud_Density: 0.025
     - _Cloud_Strength: 2
     - _Cull: 2
@@ -141,19 +142,19 @@ Material:
     - _ZWrite: 1
     - _ZWriteControl: 0
     m_Colors:
-    - _AlphaHighlight: {r: 1, g: 1, b: 1, a: 0}
+    - _AlphaHighlight: {r: 0.81761, g: 0.6967682, b: 0.6967682, a: 0}
     - _AlphaShadow: {r: 0, g: 0, b: 0, a: 0}
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
-    - _BlueHighlight: {r: 0.6037736, g: 0.5315609, b: 0.4613741, a: 0}
+    - _BlueHighlight: {r: 0, g: 0, b: 0, a: 0}
     - _BlueShadow: {r: 0, g: 0, b: 0, a: 0}
     - _Cloud_Movement: {r: -0.25, g: 0.25, b: 0, a: 0}
     - _Cloud_Step: {r: 13, g: 17, b: 0, a: 0}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _GreenHighlight: {r: 0.59748423, g: 0.5958663, b: 0.5956053, a: 0}
-    - _GreenShadow: {r: 0.66666657, g: 0.61851996, b: 0.5974841, a: 0}
-    - _RedHighlight: {r: 0.76, g: 0.78, b: 0.86, a: 0}
-    - _RedShadow: {r: 0.32, g: 0.43, b: 0.48, a: 0}
+    - _GreenHighlight: {r: 0.5849056, g: 0.43277565, b: 0.37706175, a: 0}
+    - _GreenShadow: {r: 0.4716981, g: 0.4716981, b: 0.4716981, a: 0}
+    - _RedHighlight: {r: 0.43734422, g: 0.509434, b: 0.44879022, a: 0}
+    - _RedShadow: {r: 0.30042318, g: 0.3636094, b: 0.38993704, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
